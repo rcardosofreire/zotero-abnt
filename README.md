@@ -33,6 +33,8 @@ Para atualizar, baixe a versão mais recente e repita os passos.
 
 Origem: o arquivo de base é o estilo ABNT do IBICT para o Zotero, que, por sua vez, declara ter partido do estilo da Faculdade de Ciências Econômicas da UFMG. As escolhas e as alterações do ABNT RCF são de Roberto Cardoso Freire da Silva, pesquisador e Editor Responsável pela Revista Educação e Cultura Contemporânea. O estilo mantém a licença do original, a CC BY-SA 3.0.
 
+Site de Roberto Cardoso: [www.robertocardosofreire.com.br](https://www.robertocardosofreire.com.br)
+
 Autoria do estilo de base: André Luiz Appel, Ingrid Torres Schiessl, Rebeca dos Santos de Moura, Bernardo Dionízio Vechi, Diego José Macêdo, Deivdy Willian Silva e Tiago Emmanuel Nunes Braga.
 
 Este trabalho é independente e não é um produto oficial da ABNT, do IBICT ou do Zotero.
