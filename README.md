@@ -1,0 +1,42 @@
+# Estilos ABNT para o Zotero
+
+Como referenciar uma ferramenta de Inteligência Artificial, ou uma imagem gerada por ela, se a ABNT ainda não traz um modelo próprio? O ABNT RCF é um estilo gratuito para o Zotero, criado para facilitar as referências e atento às diretrizes vigentes, como a NBR 6023:2025 e a Portaria CNPq nº 3.004/2026. A referência traz a ferramenta e a versão utilizada, e a documentação oferece um modelo para declarar, no texto do trabalho, a fase e a finalidade do uso.
+
+## Documentos utilizados
+
+O ABNT RCF é baseado na NBR 6023, para as referências, e na NBR 10520, para as citações. Quanto à Inteligência Artificial, considera também as portarias do CNPq que tratam da declaração de uso na pesquisa.
+
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. **ABNT NBR 6023**: informação e documentação: referências: elaboração. 3. ed. Rio de Janeiro: ABNT, 2025.
+
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. **ABNT NBR 10520**: informação e documentação: citações em documentos: apresentação. 2. ed. Rio de Janeiro: ABNT, 2023.
+
+CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO. Portaria CNPq nº 2.664, de 6 de março de 2026. Institui a Política de Integridade na Atividade Científica do CNPq. **Diário Oficial da União**: seção 1, Brasília, DF, p. 4, 11 mar. 2026a. Disponível em: `https://www.in.gov.br/web/dou/-/portaria-cnpq-n-2.664-de-6-de-marco-de-2026-691779232`. Acesso em: 25 dez. 2026.
+
+CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO. Portaria CNPq nº 3.004, de 16 de novembro de 2026. Institui diretrizes para o uso de modelos de Inteligência Artificial Generativa - IAG e Inteligência Preditiva - IAP na pesquisa científica apoiada pelo CNPq. **Diário Oficial da União**: seção 1, extra A, Brasília, DF, p. 1, 18 nov. 2026b. Disponível em: `https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401`. Acesso em: 25 dez. 2026.
+
+## Arquivo
+
+| Estilo | Arquivo | Versão | Normas |
+|---|---|---|---|
+| ABNT RCF (autor-data) | [abnt-rcf.csl](abnt-rcf.csl) | 1.1 | NBR 6023:2025 e NBR 10520:2023 |
+
+## Como instalar
+
+1. Abra o arquivo [abnt-rcf.csl](abnt-rcf.csl) e clique no botão de download (**Download raw file**), no alto à direita do código.
+2. No Zotero, abra **Editar > Configurações** (no Mac, **Zotero > Configurações**) e entre em **Citar**.
+3. Em **Estilos**, clique no botão **+** e escolha o arquivo baixado.
+4. No Word ou no LibreOffice, abra as preferências do documento na aba do Zotero e selecione **ABNT RCF – NBR 6023:2025 (autor-data)**.
+
+Para atualizar, baixe a versão mais recente e repita os passos.
+
+## Autoria e origem
+
+Origem: o arquivo de base é o estilo ABNT do IBICT para o Zotero, que, por sua vez, declara ter partido do estilo da Faculdade de Ciências Econômicas da UFMG. As escolhas e as alterações do ABNT RCF são de Roberto Cardoso Freire da Silva, pesquisador e Editor Responsável pela Revista Educação e Cultura Contemporânea. O estilo mantém a licença do original, a CC BY-SA 3.0.
+
+Autoria do estilo de base: André Luiz Appel, Ingrid Torres Schiessl, Rebeca dos Santos de Moura, Bernardo Dionízio Vechi, Diego José Macêdo, Deivdy Willian Silva e Tiago Emmanuel Nunes Braga.
+
+Este trabalho é independente e não é um produto oficial da ABNT, do IBICT ou do Zotero.
+
+## Licença
+
+Creative Commons Atribuição-CompartilhaIgual 3.0 (CC BY-SA 3.0), a mesma do estilo de base, como ela exige. O endereço do texto completo está no arquivo [LICENSE](LICENSE). Você pode usar, adaptar e redistribuir os estilos, desde que mantenha os créditos, indique as alterações e use a mesma licença.
