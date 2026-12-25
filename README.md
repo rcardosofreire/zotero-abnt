@@ -20,16 +20,15 @@ CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO. Portaria CNPq n
 |---|---|---|---|
 | ABNT RCF (autor-data) | [abnt-rcf.csl](abnt-rcf.csl) | 1.2 | NBR 6023:2025 e NBR 10520:2023 |
 
-Os critérios do estilo, com exemplos, estão na [documentação em PDF](abnt-rcf-documentacao-pt-br.pdf).
+Os critérios do estilo, com exemplos, estão na documentação em PDF:
+
+- [Documentação (português)](abnt-rcf-documentacao-pt-br.pdf)
+- [Documentation (English)](abnt-rcf-documentation-en.pdf)
 
 ## Como instalar
 
-1. Abra o arquivo [abnt-rcf.csl](abnt-rcf.csl) e clique no botão de download (**Download raw file**), no alto à direita do código.
-2. No Zotero, abra **Editar > Configurações** (no Mac, **Zotero > Configurações**) e entre em **Citação**.
-3. Em **Gerenciador de estilo**, clique em **Adicionar a partir de arquivo...** e escolha o arquivo baixado.
-4. No Word ou no LibreOffice, abra as preferências do documento na aba do Zotero e selecione **ABNT RCF – NBR 6023:2025 (autor-data)**.
-
-Para atualizar, baixe a versão mais recente e repita os passos.
+- [Como instalar (português)](como-instalar-pt-br.md)
+- [How to install (English)](how-to-install-en.md)
 
 ### Importante: livros com subtítulo
 
