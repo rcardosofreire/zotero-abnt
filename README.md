@@ -1,6 +1,6 @@
 # Estilos ABNT para o Zotero
 
-Como referenciar uma ferramenta de Inteligência Artificial, ou uma imagem gerada por ela, se a ABNT ainda não traz um modelo próprio? O ABNT RCF é um estilo gratuito para o Zotero, criado para facilitar as referências e atento às diretrizes vigentes, como a NBR 6023:2025 e a Portaria CNPq nº 3.004/2026. A referência traz a ferramenta e a versão utilizada, e a documentação oferece um modelo para declarar, no texto do trabalho, a fase e a finalidade do uso.
+Como referenciar recursos digitais de livros lidos no Kindle, ou de conteúdos gerados por Inteligência Artificial (IA), se a ABNT nem sempre traz um modelo próprio? O ABNT RCF é um estilo gratuito para o Zotero, atento às diretrizes vigentes, como a NBR 6023:2025 e a Portaria CNPq nº 3.004/2026. A referência identifica o recurso utilizado e, no caso da IA, também a versão. Para declarar este uso no texto do trabalho, com a fase e a finalidade, a documentação oferece um modelo.
 
 ## Documentos utilizados
 
