@@ -13,6 +13,10 @@
 
   Origem: estilo ABNT do IBICT para o Zotero, que declara ter partido do estilo da Faculdade de
   Ciências Econômicas da UFMG. Licença CC BY-SA 3.0.
+
+  Observação: o Zotero guarda título e subtítulo no mesmo campo, e por isso os dois saem em
+  negrito. Para o destaque ficar só no título, marque o subtítulo no campo Título do item:
+  Homo Deus<b>: uma breve história do amanhã</b>
   -->
   <info>
     <title>ABNT RCF – NBR 6023:2025 (autor-data)</title>
@@ -55,7 +59,7 @@
     <category citation-format="author-date"/>
     <category field="generic-base"/>
     <summary>Estilo baseado nas normas ABNT NBR 6023:2025 e NBR 10520:2023.</summary>
-    <updated>2026-12-25T22:30:00+00:00</updated>
+    <updated>2026-12-25T23:05:00+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0). Obra derivada do estilo do IBICT (autoria completa), com alterações.</rights>
   </info>
   <locale xml:lang="pt">
@@ -336,8 +340,11 @@
           <text value="ed."/>
         </group>
       </if>
-      <else>
+      <else-if variable="edition">
         <text variable="edition"/>
+      </else-if>
+      <else>
+        <text macro="version"/>
       </else>
     </choose>
   </macro>
@@ -639,6 +646,7 @@
           <else-if type="webpage post-weblog" match="any">
             <text macro="title"/>
             <text macro="translator"/>
+            <text macro="edition"/>
             <group delimiter=", ">
               <text macro="container-title"/>
               <text variable="publisher-place"/>

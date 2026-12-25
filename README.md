@@ -18,7 +18,7 @@ CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO. Portaria CNPq n
 
 | Estilo | Arquivo | Versão | Normas |
 |---|---|---|---|
-| ABNT RCF (autor-data) | [abnt-rcf.csl](abnt-rcf.csl) | 1.1 | NBR 6023:2025 e NBR 10520:2023 |
+| ABNT RCF (autor-data) | [abnt-rcf.csl](abnt-rcf.csl) | 1.2 | NBR 6023:2025 e NBR 10520:2023 |
 
 Os critérios do estilo, com exemplos, estão na [documentação em PDF](abnt-rcf-documentacao.pdf).
 
@@ -30,6 +30,16 @@ Os critérios do estilo, com exemplos, estão na [documentação em PDF](abnt-rc
 4. No Word ou no LibreOffice, abra as preferências do documento na aba do Zotero e selecione **ABNT RCF – NBR 6023:2025 (autor-data)**.
 
 Para atualizar, baixe a versão mais recente e repita os passos.
+
+### Importante: livros com subtítulo
+
+O Zotero não tem campos separados para título e subtítulo. Por isso, nos livros, os dois saem em negrito, quando o destaque deveria ficar só no título. Para corrigir, coloque o subtítulo entre `<b>` e `</b>`, no campo **Título** do item:
+
+`Homo Deus<b>: uma breve história do amanhã</b>`
+
+A referência sai assim: **Homo Deus**: uma breve história do amanhã.
+
+Parece invertido, mas, em um texto que já está em negrito, esta marca retira o destaque. O mesmo vale para teses e relatórios. Nos artigos de revista, não é preciso marcar nada, porque o negrito fica no nome da revista.
 
 ## Autoria e origem
 
