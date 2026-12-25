@@ -3,9 +3,10 @@
   <!--
   ABNT RCF, por Roberto Cardoso Freire da Silva, pesquisador e Editor Responsável pela
   Revista Educação e Cultura Contemporânea.
+  Site: www.robertocardosofreire.com.br
 
-  Criado para facilitar as referências, inclusive as de Inteligência Artificial, atento às
-  diretrizes vigentes.
+  Criado para facilitar as referências, inclusive as de recursos digitais, como o livro lido no
+  Kindle e o conteúdo gerado por Inteligência Artificial, atento às diretrizes vigentes.
 
   Documentos utilizados: ABNT NBR 6023:2025; ABNT NBR 10520:2023; Portaria CNPq nº 2.664/2026;
   Portaria CNPq nº 3.004/2026.
@@ -54,7 +55,7 @@
     <category citation-format="author-date"/>
     <category field="generic-base"/>
     <summary>Estilo baseado nas normas ABNT NBR 6023:2025 e NBR 10520:2023.</summary>
-    <updated>2026-12-25T22:05:00+00:00</updated>
+    <updated>2026-12-25T22:30:00+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0). Obra derivada do estilo do IBICT (autoria completa), com alterações.</rights>
   </info>
   <locale xml:lang="pt">
