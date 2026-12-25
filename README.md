@@ -25,8 +25,8 @@ Os critérios do estilo, com exemplos, estão na [documentação em PDF](abnt-rc
 ## Como instalar
 
 1. Abra o arquivo [abnt-rcf.csl](abnt-rcf.csl) e clique no botão de download (**Download raw file**), no alto à direita do código.
-2. No Zotero, abra **Editar > Configurações** (no Mac, **Zotero > Configurações**) e entre em **Citar**.
-3. Em **Estilos**, clique no botão **+** e escolha o arquivo baixado.
+2. No Zotero, abra **Editar > Configurações** (no Mac, **Zotero > Configurações**) e entre em **Citação**.
+3. Em **Gerenciador de estilo**, clique em **Adicionar a partir de arquivo...** e escolha o arquivo baixado.
 4. No Word ou no LibreOffice, abra as preferências do documento na aba do Zotero e selecione **ABNT RCF – NBR 6023:2025 (autor-data)**.
 
 Para atualizar, baixe a versão mais recente e repita os passos.
