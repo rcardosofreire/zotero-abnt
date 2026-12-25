@@ -40,6 +40,10 @@ A referência sai assim: **Homo Deus**: uma breve história do amanhã.
 
 Parece invertido, mas, em um texto que já está em negrito, esta marca retira o destaque. O mesmo vale para teses e relatórios. Nos artigos de revista, não é preciso marcar nada, porque o negrito fica no nome da revista.
 
+## Como citar
+
+SILVA, Roberto Cardoso Freire da. **ABNT RCF**: estilo de citação para o Zotero. 2026. DOI: https://doi.org/10.5281/zenodo.25642891.
+
 ## Autoria e origem
 
 Origem: o arquivo de base é o estilo ABNT do IBICT para o Zotero, que, por sua vez, declara ter partido do estilo da Faculdade de Ciências Econômicas da UFMG. As escolhas e as alterações do ABNT RCF são de Roberto Cardoso Freire da Silva, pesquisador e Editor Responsável pela Revista Educação e Cultura Contemporânea. O estilo mantém a licença do original, a CC BY-SA 3.0.
